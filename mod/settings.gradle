@@ -5,7 +5,7 @@ pluginManagement {
         // see https://maven.fabricmc.net/fabric-loom/fabric-loom.gradle.plugin/maven-metadata.xml for new versions
         id 'net.fabricmc.fabric-loom' version '1.18.1'
         // see https://projects.neoforged.net/neoforged/moddevgradle for new versions
-        id 'net.neoforged.moddev' version '2.0.148'
+        id 'net.neoforged.moddev' version '2.0.149'
     }
     repositories {
         gradlePluginPortal()
